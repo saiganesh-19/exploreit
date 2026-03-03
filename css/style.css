@@ -1,0 +1,312 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+html, body {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+footer {
+  margin-top: auto;
+}
+
+body {
+  background: #0f172a;
+  color: white;
+  transition: 0.4s;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 50px;
+ background: #020617;
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: #38bdf8;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #38bdf8;
+}
+
+.hamburger {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+.card-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 15px;
+  transition: 0.4s;
+}
+
+.card:hover .card-img {
+  transform: scale(1.05);
+}
+/* Hero */
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url('../images/hero.jpg') center/cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  animation: fadeIn 2s ease-in-out;
+}
+
+.hero h1 {
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  max-width: 600px;
+  opacity: 0.8;
+}
+
+.btn {
+  margin-top: 25px;
+  margin-bottom: 25px;
+  padding: 12px 30px;
+  border-radius: 30px;
+  background: linear-gradient(45deg, #38bdf8, #6366f1);
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+}
+
+/* Cards */
+.cards {
+  padding: 80px 10%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(15px);
+  padding: 30px;
+  border-radius: 20px;
+  transition: 0.4s;
+  text-align: center;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 25px rgba(56,189,248,0.4);
+}
+
+.about-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 10%;
+  gap: 50px;
+}
+
+.about-img img {
+  width: 400px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 20px;
+  transition: 0.4s;
+}
+
+.about-img img:hover {
+  transform: scale(1.05);
+}
+
+.about-text {
+  max-width: 500px;
+}
+.attendance {
+  padding: 60px 10%;
+}
+
+.student {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255,255,255,0.05);
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+
+.student button {
+  margin-left: 10px;
+}
+
+.about-text h2 {
+  margin-bottom: 15px;
+  font-size: 28px;
+  color: #38bdf8;
+}
+
+.reverse {
+  flex-direction: row-reverse;
+}
+
+/* Mobile */
+@media(max-width: 768px) {
+  .about-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .reverse {
+    flex-direction: column;
+  }
+
+  .about-img img {
+    width: 100%;
+  }
+}
+/* Dashboard */
+.dashboard {
+  padding: 80px 10%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+.stat {
+  background: linear-gradient(45deg, #1e293b, #334155);
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  transition: 0.4s;
+}
+
+.stat:hover {
+  transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #020617;
+}
+
+/* Dark Mode */
+/* Light Mode Styles */
+body.dark-mode {
+  background: #f1f5f9;
+  color: #111827;
+}
+
+/* Navbar */
+body.dark-mode .navbar {
+  background: #e2e8f0;
+  color: #111827;
+}
+
+body.dark-mode .nav-links a {
+  color: #111827;
+}
+
+body.dark-mode .nav-links a:hover {
+  color: #2563eb;
+}
+
+/* Cards */
+body.dark-mode .card {
+  background: #ffffff;
+  color: #111827;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* Dashboard Stats */
+body.dark-mode .stat {
+  background: #ffffff;
+  color: #111827;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* Attendance rows */
+body.dark-mode .student {
+  background: #ffffff;
+  color: #111827;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+body.dark-mode footer {
+  background: #e2e8f0;
+  color: #111827;
+}
+/* Animations */
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background: #0f172a;
+    position: absolute;
+    top: 80px;
+    right: 0;
+    padding: 20px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+}

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Campus Portal</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- JS -->
+  <script defer src="js/script.js"></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">CampusPortal</div>
+
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="courses.html">Courses</a></li>
+    <li><a href="dashboard.html">Dashboard</a></li>
+    <li><a href="attendance.html">Attendance</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+
+  <div>
+    <span class="hamburger" onclick="toggleMenu()">☰</span>
+    <button onclick="toggleDarkMode()" class="btn"id="themeBtn">Dark</button>
+  </div>
+</nav>
+
+<!-- DASHBOARD SECTION -->
+<section class="dashboard">
+
+  <div class="stat">
+    <h2 id="totalStudents">10</h2>
+    <p>Total Students</p>
+  </div>
+
+  <div class="stat">
+    <h2 id="presentCount">0</h2>
+    <p>Present</p>
+  </div>
+
+  <div class="stat">
+    <h2 id="absentCount">0</h2>
+    <p>Absent</p>
+  </div>
+
+  <div class="stat">
+    <h2 id="attendancePercent">0%</h2>
+    <p>Attendance %</p>
+  </div>
+
+  <div class="stat">
+    <h2>4</h2>
+    <p>Total Courses</p>
+  </div>
+
+</section>
+<!-- FOOTER -->
+<footer>
+  © 2026 Campus Portal | Designed by Ganesh
+</footer>
+
+</body>
+</html>
